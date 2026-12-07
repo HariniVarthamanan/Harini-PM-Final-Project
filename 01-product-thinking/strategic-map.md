@@ -1,7 +1,7 @@
 # Strategic Discovery Map (Module 1)
 
 ## Responses
-- **Write one feature from the map that, if an engineer asked “why is this a priority for our 12-week roadmap?”, you honestly could not give a strategic answer for.:** _(not filled in)_
-- **Write one feature that looks “correct” for the app but has zero strategic weight, you have no idea if it helps the company make money or whether a single user actually asked for it.:** _(not filled in)_
-- **Compare V3 to your Step 1 baseline. What changed, and is the output objectively better, did the AI get smarter, or did your added PM knowledge (JTBD, effort/impact, retention) force it to be useful?:** _(not filled in)_
-- **Key takeaway: how does this prove the PM’s role is to think while the AI’s role is to execute?:** _(not filled in)_
+- **Write one feature from the map that, if an engineer asked “why is this a priority for our 12-week roadmap?”, you honestly could not give a strategic answer for.:** Preferred units, this would be helpful with the diversity of the product launch.
+- **Write one feature that looks “correct” for the app but has zero strategic weight, you have no idea if it helps the company make money or whether a single user actually asked for it.:** Weekly hydration history. A seven-day bar chart of water intake looks right at home in a tracker. We have no evidence that users asked for it, that it would bring them back, or that it would help generate revenue. “Trackers usually have charts” is the only case for it.
+- **Compare V3 to your Step 1 baseline. What changed, and is the output objectively better, did the AI get smarter, or did your added PM knowledge (JTBD, effort/impact, retention) force it to be useful?:** Yes, it was able to provide a clearer information with the detailed prompt but my knowledge definitely plays a major role in taking a decision rather than just depending on it.
+- **Key takeaway: how does this prove the PM’s role is to think while the AI’s role is to execute?:** AI can generate ideas, challenge assumptions, and draft the discovery test. The PM owns the decision about what’s worth testing, what evidence would change the roadmap, and what the team should build with the time it has.
