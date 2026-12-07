@@ -1,21 +1,13 @@
 # Problem Hook & Value Proposition (Module 1)
 
-> **Module 1 · ★ Deliverable 1.** Repo file `01-product-thinking/problem-hook.md`, part of your submission.
-> Do the lab in the **Module 1 · Lab 2 Guide** (linked from the Module 1 deck), then click **Copy as Markdown** and paste over this file, or click **Download .md** and upload the file here. Commit it either way.
-> It becomes the **Problem, Value & Hypothesis** slide of your Module 6 final deck. (Your Module 1 · Lab 1 discovery map lands in `strategic-map.md`.)
-> If we do nothing for 12 months, the company will…
-> The user is currently forced to…
-> We must solve [business risk] by addressing [user pain]…
-> For **[who]**, we will **[value]** because **[urgent why]**.
-
 ## Responses
-- **Chosen path (StreamLine, RouteLogic or your own):** _(not filled in)_
-- **Strategic crisis: if the company does nothing for 12 months, what happens to its market position?:** _(not filled in)_
-- **Moment of misery: what is the user doing outside the product because it is not serving them?:** _(not filled in)_
-- **Problem hook: the business risk and user pain in one urgent sentence:** _(not filled in)_
-- **Value proposition: the new value of your initiative, and why it is urgent to launch now:** _(not filled in)_
+- **Chosen path, which scenario are you committing to? (StreamLine or RouteLogic, or your own):** RouteLogic
+- **Strategic crisis, based on the brief, if the company does nothing for 12 months, what happens to its market position?:** If we do nothing for 12 months, the company will lose its largest enterprise account which is currently trialing a leaner competitor and see continued decline in usage among the frontline coordinators who coordinate fleets in real time, pushing more enterprise accounts toward leaner rivals.
+- **Moment of misery, what is the user likely doing outside the product (Google, spreadsheets, a competitor) because your tool isn’t serving them?:** The user is currently forced to work around an all-in-one suite that has become an administrative burden, navigating distractions and specialized features used by only a small fraction of customers while trying to coordinate fleets in real time.
+- **Problem hook, summarize the business risk and user pain into one urgent sentence.:** We must solve the declining usage among real-time fleet coordinators and the risk of losing our largest enterprise account to a leaner competitor by stripping away distractions and administrative burden to restore operational simplicity.
+- **Value proposition, based on the proposed initiative (Spotlight or Velocity), what is the new value and why is it urgent to launch now?:** RouteLogic Velocity restores the product's operational simplicity and promise of speed by auditing the experience to strip out legacy noise while keeping high-end enterprise capabilities (like global shipping compliance and executive financial reporting) available out of the everyday user's way. Launching now is urgent because usage is already declining among frontline coordinators and our largest enterprise account is actively trialing a leaner competitor.
 
 ## Cold-read your own hook
-- **Is the business risk high enough to justify a new initiative?:** _(not filled in)_
-- **Is the moment of misery a systemic problem or an edge case?:** _(not filled in)_
-- **Does the value proposition remove the obstacle you identified?:** _(not filled in)_
+- **Is the business risk high enough to justify a new initiative, a high-stakes threat, or a minor inconvenience?:** It is a high-stakes threat that justifies a dedicated initiative. Our largest enterprise account is actively trialing a leaner competitor, and usage is declining among the frontline coordinators who rely on the platform to manage fleets in real time. Because leaner rivals are actively pulling enterprise accounts away, failing to act puts our anchor revenue and core market position at immediate risk.
+- **Is the moment of misery a systemic problem or just an edge case?:** It is a systemic problem. Years of saying yes to every request have turned the entire all-in-one suite into a collection of specialized features used by only a small fraction of customers. As a result, the product as a whole has become an administrative burden for the frontline coordinators who rely on it daily, driving a broad decline in real-time usage rather than an isolated complaint from a single user.
+- **Does the value proposition actually remove the obstacle you identified, or is it a generic feature?:** It directly removes the obstacle rather than adding another generic feature. The core obstacle is that everyday real-time coordination is buried under specialized legacy noise and administrative burden. RouteLogic Velocity addresses this at the root by auditing the current experience to strip out distractions and keeping high-end enterprise capabilities (like global shipping compliance and executive financial reporting) out of the everyday user's way, directly restoring operational simplicity and the promise of speed.
