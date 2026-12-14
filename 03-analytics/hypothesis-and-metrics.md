@@ -1,33 +1,39 @@
 # Hypothesis & Success Metrics (Module 3)
 
-> **Module 3 · ★ Deliverable 3.** Repo file `03-analytics/hypothesis-and-metrics.md`, part of your submission.
-> Do the lab in the **Module 3 · Lab Guide** (linked from the Module 3 deck), then click **Copy as Markdown** and paste over this file, or click **Download .md** and upload the file here. Commit it either way.
-> It feeds the **Problem, Value & Hypothesis** slide of your Module 6 final deck.
-> Based on [qual + quant evidence], I believe that [solving X] for [persona] will result in [outcome], as measured by a [X%] change in [success metric]. I will protect [guardrail metric] and make a go/no-go decision after [decision window].
-
 ## Pre-work · Hypothesis check
-- **Role: who you are solving for (from Module 2):** _(not filled in)_
-- **Goal: what this user is ultimately trying to achieve:** _(not filled in)_
-- **Friction / moment of misery: the specific pain blocking their goal:** _(not filled in)_
-- **Current workaround: the external tool or manual process they rely on (Module 2):** _(not filled in)_
-- **Problem hook: your one-sentence framing of the business crisis (Module 1):** _(not filled in)_
-- **Value proposition: the outcome your initiative promised to deliver (Module 1):** _(not filled in)_
+- **Role , who you are solving for (from M2):** A fleet dispatcher at a mid-sized third-party logistics provider who coordinates active delivery routes and reassigns drivers as conditions change.
+- **Goal , what this user is ultimately trying to achieve:** Get route changes to drivers in time for them to act and keep deliveries on track.
+- **Friction / moment of misery , the specific pain blocking their goal:** The dispatcher reassigns a route, but the driver sees the change 10–15 minutes later, after they’ve already driven the wrong way. The dispatch team relies on WhatsApp to coordinate changes.
+- **Current workaround , the external tool or manual process they rely on (M2):** A WhatsApp group shared by dispatchers and drivers for communicating route changes.
+- **Problem Hook , your one-sentence framing of the business crisis (M1):** We must solve the declining usage among real-time fleet coordinators and the risk of losing our largest enterprise account to a leaner competitor by stripping away distractions and administrative burden to restore operational simplicity.
+- **Value Proposition , the outcome your initiative promised to deliver (M1):** RouteLogic Velocity restores the product's operational simplicity and promise of speed by auditing the experience to strip out legacy noise while keeping high-end enterprise capabilities (like global shipping compliance and executive financial reporting) available out of the everyday user's way. Launching now is urgent because usage is already declining among frontline coordinators and our largest enterprise account is actively trialing a leaner competitor.
 
 ## Read your data snapshots
-- **Funnel data: does it confirm your Module 2 friction point?:** _(not filled in)_
-- **Retention patterns: do they match the workaround your persona used?:** _(not filled in)_
-- **LTV gap and content mix: do they confirm the moment of misery your persona described?:** _(not filled in)_
-- **Tool adoption: does low adoption confirm your persona is burdened by tools they do not use?:** _(not filled in)_
-- **Workflow data: does it match the manual process you documented in Module 2?:** _(not filled in)_
-- **CSAT heatmap: which cell maps most directly to your persona's friction?:** _(not filled in)_
+- **Does the funnel data confirm your M2 friction point, or does it tell a different story? Note where the numbers align with the qualitative pain you found and where they diverge.:** _(not filled in)_
+- **Do the retention patterns align with the workaround your M2 persona used to find content? Note what the Mo. 0→1 drop suggests about the onboarding experience your persona described as frustrating.:** _(not filled in)_
+- **Does the LTV gap and the content mix (61% trending for Wanderers) confirm the moment of misery your persona described? Note which segment your persona is in and whether the data confirms their pain.:** _(not filled in)_
+- **Does the low adoption confirm your persona is burdened by tools they don’t use? Note whether the low scheduling adoption (42%) for coordinators matches your M2 moment of misery.:** The 42% scheduling adoption doesn’t directly match the M2 moment of misery. The dispatcher has already reassigned an active route. The driver sees the update 10–15 minutes later, after heading the wrong way, so the team uses WhatsApp to relay changes. The metric that would test that pain is time from route reassignment to when the driver sees or acknowledges the update.
+
+The snapshot’s critical signal also needs a correction. Shift Scheduling is the exception to the “everything else is below 25%” claim for coordinators, at 42%.
+- **Does the workflow data match the manual process or hack you documented in M2? Note whether the specific drop-offs or time gaps explain why your persona avoids the digital tool.:** Route assignment takes 8.2 minutes versus a 4-minute benchmark, which shows friction in the assignment step. In M2, the problem happens after the dispatcher reassigns an active route. The driver sees the change 10–15 minutes later, after heading the wrong way, so the team uses WhatsApp to relay changes. This snapshot measures time spent assigning routes. The time from reassignment to driver receipt or acknowledgment is the metric that would directly test the workaround.
+
+The largest observed drop is from route assignment (71%) to compliance checks (48%), a 23-percentage-point decline. Compliance also has the largest time gap at 11.6 minutes over benchmark. That makes compliance a plausible reason coordinators skip later steps in RouteLogic. The funnel alone can’t establish why they stop or whether they switch to another tool.
+
+The 69% abandonment claim needs a correction. The funnel shows that 69% of the starting group didn’t reach shift handoff. That percentage includes coordinators who stopped before route assignment.
+- **Look at the CSAT heatmap. Which specific cell most directly maps to your persona’s friction? Note how the NPS trend justifies the urgency of your M1 Problem Hook.:** The closest match is Drivers × Core Dispatch (4.3/5). Your dispatcher initiates the reassignment, but the moment of misery happens on the driver’s side. The driver sees the change 10–15 minutes late, after heading the wrong way, so the team uses WhatsApp to relay updates. The 4.3 is an aggregate satisfaction score for Core Dispatch. The specific failure would be measured by the time from reassignment to when the driver sees or acknowledges the update.
+
+Coordinator NPS fell 30 points, from +18 to −12, assuming the stated 30-point drop is correct and the current score has a missing minus sign. That decline, alongside an increase in daily workaround time from about 9 to 31 minutes, supports the urgency of your M1 Problem Hook. Complexity was also cited by 4 of 5 churned accounts, up from 1 of 8 two years ago. Together, those signals support simplifying frontline workflows now, especially while your largest account is actively trialing a leaner competitor.
 
 ## Step 3 · Craft your hypothesis
-- **Qualitative evidence (Module 2): the specific friction for your persona:** _(not filled in)_
-- **Quantitative evidence (Module 3): the metric or data point that confirms the pain, with the number:** _(not filled in)_
-- **Persona: role, goal and the friction you confirmed:** _(not filled in)_
-- **Problem you are solving: one sentence on the friction this initiative removes:** _(not filled in)_
-- **Strategic outcome: the behavior change you expect, and how it maps to retention, revenue or churn:** _(not filled in)_
-- **Primary success metric: the leading indicator that tells you the gap is closing:** _(not filled in)_
-- **Guardrail metric: the metric that must not drop:** _(not filled in)_
-- **Decision window: how much time or data before you scale, pivot or kill:** _(not filled in)_
-- **Your full hypothesis sentence: name the metric, the persona and the outcome:** _(not filled in)_
+- **Qualitative evidence (from M2) , quote the specific friction / moment of misery for your persona:** The dispatcher reassigns a route, but the driver sees the change 10–15 minutes later, after they’ve already driven the wrong way.” The dispatch team uses a shared WhatsApp group to relay route changes.
+- **Quantitative evidence (from M3) , name the metric or data point that confirms the pain; cite the number:** Route assignment averages 8.2 minutes vs. a 4.0-minute benchmark (Snapshot 2), and coordinators lose 31 minutes per day to manual workarounds, up from about 9 minutes (Snapshot 3). These figures corroborate dispatch friction and reliance on workarounds. The 10–15-minute driver delay comes from M2.
+- **Persona , role, goal, and the friction you confirmed in the reconciliation steps:** A fleet dispatcher at a mid-sized third-party logistics provider who needs drivers to act on route changes in time to keep deliveries on track. When an update reaches a driver after they’ve headed the wrong way, the dispatcher relies on WhatsApp to relay the change.
+- **Problem you are solving , one sentence describing the specific friction this initiative removes:** RouteLogic Velocity closes the gap between reassigning an active route and getting the driver to see and act on the update.
+- **Strategic outcome , what behaviour change do you expect, and how does it map to retention / revenue / churn?:** Dispatchers relay more live route changes entirely in RouteLogic and rely less on WhatsApp. Making RouteLogic dependable for a daily frontline task supports coordinator retention and helps reduce churn risk at the largest enterprise account.
+- **Primary success metric (initiative signal) , the leading indicator that tells you the gap is closing:** Percentage of active route reassignments acknowledged by the assigned driver in RouteLogic within 2 minutes, measured from the moment the dispatcher saves the change. Include every eligible reassignment in the denominator, including those never acknowledged.
+- **Guardrail metric (product signal) , the metric that must NOT drop; it protects your existing base:** Manager Reporting CSAT stays at or above 4.5/5. Managers use Financial Reporting heavily (86% of manager daily active users in Snapshot 1), so this protects a capability they already value.
+- **Decision window , how much time or data before you scale, pivot, or kill? minimum threshold to proceed?:** Establish a pre-pilot baseline, then run a four-week pilot. Review the results once there are at least 100 eligible live reassignments and manager CSAT can be assessed. These are proposed pilot criteria.
+- Scale if at least 90% of reassignments are acknowledged in RouteLogic within 2 minutes, WhatsApp fallback declines from baseline, and Manager Reporting CSAT holds at 4.5/5 or higher.
+- Pivot if timely acknowledgments improve but miss the target, WhatsApp fallback stays flat, or the guardrail drops. Check where the delay occurs before revising the workflow.
+- Stop the current approach if neither timely acknowledgment nor WhatsApp fallback improves after the pilot reaches the minimum sample.
+- **Draft your full hypothesis sentence , one to three sentences; quote the metric, name the persona, name the outcome:** Based on dispatchers using WhatsApp because drivers sometimes see route changes 10–15 minutes after reassignment, and on route assignment averaging 8.2 minutes against a 4-minute benchmark, I believe making live route changes immediately visible and easy to acknowledge in RouteLogic will help fleet dispatchers at mid-sized third-party logistics providers complete more reassignments in the app, rely less on WhatsApp, and reduce enterprise churn risk. I’ll measure the percentage of live route reassignments drivers acknowledge in RouteLogic within two minutes, aiming for at least 90%. I’ll maintain Manager Reporting CSAT at 4.5/5 or higher and make a go/no-go decision after a four-week pilot with at least 100 eligible reassignments.
